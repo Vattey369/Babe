@@ -408,17 +408,12 @@
     }, 550);
   }
 
-  // Event Listeners
-  openBtn.addEventListener('click', () => {
-    initAudio();
-    if (coverWelcome && coverIntro && introLineEl) {
-      coverWelcome.classList.add('is-hidden');
-      coverIntro.classList.remove('is-hidden');
-      playIntroSequence(0);
-    } else {
-      finishIntro();
-    }
-  });
+  // Auto-start 1-line-at-a-time intro immediately on page load (no click needed!)
+  if (introLineEl) {
+    playIntroSequence(0);
+  } else {
+    finishIntro();
+  }
 
   if (skipIntroBtn) {
     skipIntroBtn.addEventListener('click', () => {
