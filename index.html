@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Abderraof ✨ Happy End of 2026</title>
+  <meta name="description" content="A New Year's Eve 2026 surprise for Abderraof — from Cambodia to Algeria with all my love." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fullscreen Fireworks & Starry Sky Canvas -->
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Gift Cover Overlay -->
+  <div id="cover-overlay" class="cover-overlay" role="dialog" aria-modal="true" aria-label="Open your 2026 surprise">
+    <div class="cover-card">
+      <div class="cover-badge">December 31, 2026</div>
+      <h1 class="cover-title">For You, <span>Abderraof</span></h1>
+      <p class="cover-subtitle">
+        A little sky full of fireworks, from Cambodia 🇰🇭 to Algeria 🇩🇿
+      </p>
+      <button id="open-surprise-btn" class="btn-primary pulse-glow">
+        <span>Open Your Surprise</span>
+        <span class="sparkle-icon">✨</span>
+      </button>
+      <p class="cover-hint">Tap anywhere after opening to launch more fireworks</p>
+    </div>
+  </div>
+
+  <!-- Top Controls -->
+  <header class="top-bar">
+    <div class="brand-pill">2026 → 2027</div>
+    <div class="top-actions">
+      <button id="firework-burst-btn" class="btn-glass" title="Launch fireworks">
+        🎆 Fireworks
+      </button>
+      <button id="sound-toggle-btn" class="btn-glass" aria-pressed="true" title="Toggle gentle chime sound">
+        🔊 Sound On
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content is-hidden">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <p class="eyebrow">Goodbye 2026 • Welcome 2027</p>
+      <h1 class="hero-title">
+        Happy New Year’s Eve,<br />
+        <span class="name-highlight">Abderraof</span>
+      </h1>
+      <p class="hero-subtitle">
+        2026 is the year we found each other — and every mile between
+        <strong>Cambodia</strong> and <strong>Algeria</strong> only makes my love for you shine brighter.
+      </p>
+
+      <!-- Dual Timezone Connection Card -->
+      <div class="connection-card glass-panel">
+        <div class="location-box">
+          <div class="flag-label">🇰🇭 Cambodia</div>
+          <div id="cambodia-time" class="live-clock">--:--:--</div>
+          <div id="cambodia-date" class="live-date">Dec 31, 2026</div>
+        </div>
+
+        <div class="heart-bridge" aria-hidden="true">
+          <div class="bridge-line"></div>
+          <div class="bridge-heart">❤️</div>
+          <div class="bridge-caption">One Sky</div>
+        </div>
+
+        <div class="location-box">
+          <div class="flag-label">🇩🇿 Algeria</div>
+          <div id="algeria-time" class="live-clock">--:--:--</div>
+          <div id="algeria-date" class="live-date">Dec 31, 2026</div>
+        </div>
+      </div>
+
+      <div id="countdown-banner" class="countdown-banner">
+        Loading New Year countdown...
+      </div>
+    </section>
+
+    <!-- Line-by-Line Cinematic Wish Reader -->
+    <section class="story-reader-section section">
+      <div class="story-reader glass-panel">
+        <span class="letter-tag">Read Slowly, One Line At A Time</span>
+        <div class="story-stage">
+          <p id="story-line" class="story-line"></p>
+        </div>
+        <div class="story-controls">
+          <span id="story-progress" class="story-progress">1 / 8</span>
+          <div class="story-btns">
+            <button id="story-replay-btn" class="btn-glass" type="button">↻ Replay</button>
+            <button id="story-next-btn" class="btn-glass" type="button">Next →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section class="letter-section section">
+      <article class="letter-card glass-panel">
+        <div class="letter-header">
+          <span class="letter-tag">A Letter From My Heart</span>
+          <h2>My Dearest Abderraof,</h2>
+        </div>
+
+        <div class="letter-body">
+          <p>
+            Babe, I really love you. <strong>2026</strong> is the year that we got to know each other —
+            and it will forever hold a special place in my heart. It’s so amazing to think back to how we
+            started from simply asking, <em>“What’s your name?”</em> when we didn’t know each other at all,
+            and now, after all the time we’ve spent together, we love each other so deeply until today.
+          </p>
+          <p>
+            As this year comes to an end, I wish you the very best and endless success in your life, always.
+            Please take care of yourself, stay healthy, and stay happy — because your happiness means the world to me.
+          </p>
+          <p>
+            Even though you are in <strong>Algeria</strong> and I am in <strong>Cambodia</strong>,
+            you are always the closest person to my heart.
+          </p>
+          <p class="prayer-quote">
+            “I pray to God to make us successful together — blessed with good health, true happiness,
+            and abundance. We’ll be millionaires, yes, and even richer in our love, traveling the world together,
+            and loving each other until we’re old and grey.”
+          </p>
+        </div>
+
+        <div class="letter-footer">
+          <div class="signature">Forever yours,</div>
+          <div class="signature-sub">Across the miles, with all my love 💕</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Our Movie Nights Section -->
+    <section class="movies-section section">
+      <div class="section-heading">
+        <p class="eyebrow">Our Little Tradition</p>
+        <h2>Netflix Nights, Week by Week 🎬</h2>
+        <p class="section-desc">
+          His turn one week, my turn the next — sharing stories together across the miles.
+        </p>
+      </div>
+
+      <div class="movie-spotlight glass-panel">
+        <div class="movie-badge">My Special Pick For Us</div>
+        <h3 class="movie-title">The Space Between Us</h3>
+        <p class="movie-note">
+          Just like <em>The Space Between Us</em> is a love story with a happy ending, I know our story
+          across Cambodia and Algeria will have our happy ending too. Every movie night with you makes
+          the distance disappear — here’s to many more cozy nights together in 2027.
+        </p>
+        <div class="movie-meta">
+          <span class="meta-pill">🍿 Week-by-Week Tradition</span>
+          <a
+            class="meta-link"
+            href="https://www.imdb.com/title/tt3922818/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View on IMDb ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Song Section -->
+    <section class="song-section section">
+      <div class="song-card glass-panel">
+        <div class="song-icon" aria-hidden="true">🎵</div>
+        <div class="song-info">
+          <div class="movie-badge">Our Song</div>
+          <h3 class="song-title">Special Someone</h3>
+          <p class="song-artist">Glomyy Vincent ft. Olica</p>
+          <p class="song-note">
+            Remember when I played this song for you? From those first moments together,
+            you became my <em>Special Someone</em>.
+          </p>
+          <audio class="song-audio-player" controls preload="metadata">
+            <source src="special-someone.mp3" type="audio/mpeg" />
+          </audio>
+          <a
+            class="meta-link song-fallback-link"
+            href="https://www.youtube.com/watch?v=HiFRDmv0N5E"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ▶ Listen on YouTube ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our 2027 Dreams Section -->
+    <section class="dreams-section section">
+      <div class="section-heading">
+        <p class="eyebrow">Our Prayers &amp; Promises</p>
+        <h2>What I Wish For Us</h2>
+        <p class="section-desc">Tap any card to send a firework wish into the sky</p>
+      </div>
+
+      <div class="dreams-grid">
+        <button
+          class="dream-card glass-panel"
+          data-wish="Health & Happiness"
+          data-message="Abderraof, before anything else, I pray God always keeps you safe, healthy, and smiling — your happiness is my happiness."
+        >
+          <div class="dream-icon">🤍</div>
+          <h3>Health &amp; Happiness</h3>
+          <p>May God protect your health, fill your days with peace, and keep that smile on your face always.</p>
+        </button>
+
+        <button
+          class="dream-card glass-panel"
+          data-wish="Success & Millionaires"
+          data-message="I believe in us so much. May 2027 bless our hard work — becoming millionaires together, and even richer in our love."
+        >
+          <div class="dream-icon">✨</div>
+          <h3>Success &amp; Abundance</h3>
+          <p>Wishing us unstoppable success together — building our dreams and becoming millionaires side by side.</p>
+        </button>
+
+        <button
+          class="dream-card glass-panel"
+          data-wish="Travel Together"
+          data-message="One day soon there will be no screen between Cambodia and Algeria — just us, passports in hand, traveling the world together."
+        >
+          <div class="dream-icon">✈️</div>
+          <h3>Travel Together</h3>
+          <p>No more distance between Cambodia and Algeria — exploring the world hand in hand.</p>
+        </button>
+
+        <button
+          class="dream-card glass-panel"
+          data-wish="Old & Grey"
+          data-message="From 2026 when we first asked each other’s names, all the way until we’re old and grey — I want every year with you."
+        >
+          <div class="dream-icon">🥂</div>
+          <h3>Until Old &amp; Grey</h3>
+          <p>Richer in love every single year, growing old and grey together with the same spark we found in 2026.</p>
+        </button>
+      </div>
+
+      <div id="wish-spotlight" class="wish-spotlight glass-panel" aria-live="polite">
+        <span class="wish-spotlight-label">Tap any wish above to read my prayer for you ✨</span>
+      </div>
+    </section>
+
+    <!-- Grand Finale Section -->
+    <section class="finale-section section">
+      <div class="finale-card glass-panel">
+        <h2>Cheers to Us &amp; 2027 🎆</h2>
+        <p>Thank you for being part of my 2026, Abderraof. Let’s make every year after this even brighter.</p>
+        <button id="grand-finale-btn" class="btn-primary">
+          <span>Celebrate Together</span>
+          <span>💖</span>
+        </button>
+        <p id="wish-toast" class="wish-toast" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
