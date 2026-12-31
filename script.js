@@ -365,14 +365,67 @@
     });
   }
 
+  const coverWelcome = document.getElementById('cover-welcome');
+  const coverIntro = document.getElementById('cover-intro');
+  const introLineEl = document.getElementById('intro-line');
+  const skipIntroBtn = document.getElementById('skip-intro-btn');
+
+  const introLines = [
+    'To the guy I want to live with until we’re old and grey…',
+    'And discover the whole Earth together, hand in hand.',
+    '2026 gave me the happiest thing in my life — getting to know you.',
+    'From Cambodia to Algeria, my heart is always yours, Abderraof. 💕',
+  ];
+
+  let introTimer = null;
+
+  function finishIntro() {
+    clearTimeout(introTimer);
+    coverOverlay.classList.add('is-dismissed');
+    mainContent.classList.remove('is-hidden');
+    celebrateBurst(7, true);
+    showStoryLine(0);
+  }
+
+  function playIntroSequence(idx = 0) {
+    if (idx >= introLines.length) {
+      finishIntro();
+      return;
+    }
+
+    introLineEl.classList.remove('is-shown');
+    introLineEl.classList.add('is-fading-out');
+
+    setTimeout(() => {
+      introLineEl.textContent = introLines[idx];
+      introLineEl.classList.remove('is-fading-out');
+      void introLineEl.offsetWidth;
+      introLineEl.classList.add('is-shown');
+
+      introTimer = setTimeout(() => {
+        playIntroSequence(idx + 1);
+      }, 3300);
+    }, 550);
+  }
+
   // Event Listeners
   openBtn.addEventListener('click', () => {
     initAudio();
-    coverOverlay.classList.add('is-dismissed');
-    mainContent.classList.remove('is-hidden');
-    celebrateBurst(6, true);
-    showStoryLine(0);
+    if (coverWelcome && coverIntro && introLineEl) {
+      coverWelcome.classList.add('is-hidden');
+      coverIntro.classList.remove('is-hidden');
+      playIntroSequence(0);
+    } else {
+      finishIntro();
+    }
   });
+
+  if (skipIntroBtn) {
+    skipIntroBtn.addEventListener('click', () => {
+      initAudio();
+      finishIntro();
+    });
+  }
 
   burstBtn.addEventListener('click', () => {
     initAudio();

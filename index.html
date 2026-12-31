@@ -20,7 +20,7 @@
 
   <!-- Gift Cover Overlay -->
   <div id="cover-overlay" class="cover-overlay" role="dialog" aria-modal="true" aria-label="Open your 2026 surprise">
-    <div class="cover-card">
+    <div id="cover-welcome" class="cover-card">
       <div class="cover-badge">December 31, 2026</div>
       <h1 class="cover-title">For You, <span>Abderraof</span></h1>
       <p class="cover-subtitle">
@@ -31,6 +31,13 @@
         <span class="sparkle-icon">✨</span>
       </button>
       <p class="cover-hint">Tap anywhere after opening to launch more fireworks</p>
+    </div>
+
+    <div id="cover-intro" class="cover-intro is-hidden" aria-live="polite">
+      <p id="intro-line" class="intro-line"></p>
+      <button id="skip-intro-btn" class="btn-glass skip-intro-btn" type="button">
+        Skip to Fireworks →
+      </button>
     </div>
   </div>
 
